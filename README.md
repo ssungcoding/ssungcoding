@@ -55,7 +55,6 @@
 | :--- | :--- |
 | AI Modeling | PyTorch, LightGBM, Transformers, Contrastive Learning |
 | AI Agent | LangGraph, LangSmith, MCP, Multi-Agent Systems |
-| Knowledge Engineering | Protégé, Ontology Modeling, RDF/OWL, SPARQL, Turtle |
-| Data Engineering | MySQL, SQLite |
-| Service | FastAPI, React, TypeScript, JavaScript, Node.js |
-| Infrastructure | Docker, GCP, Nginx |
+| Knowledge Engineering | Protégé, Ontology Modeling, RDF/OWL |
+| Service | Python, FastAPI, React, JavaScript, Node.js |
+| Infrastructure | Docker, GCP, Nginx, NCP |
