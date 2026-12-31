@@ -9,14 +9,12 @@
       <p><strong>대상(총장상)</strong> · 2026 동국대-한국사회보장정보원 해커톤</p>
       <p>이용자 목표와 예산에 맞는 복지서비스 조합을 추천하고 모의 이용계획을 생성.</p>
       <p><strong>담당</strong> · 팀장, 온톨로지 설계, 멀티에이전트 개발, 추천 및 예산 검증 로직 구현</p>
-      <p><sub>LangGraph · Protégé · OWL · Python</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/CSID-DGU/2026-1-CECD1-3-Hanwool-06">서울교통공사 상수도 이상징후 탐지 서비스</a></h3>
       <p><strong>우수상</strong> · 2026년 겨울 종합설계2 결과발표 전시회<br><strong>장려상</strong> · 2026학년도 1학기 S.M.A.R.T. 토너먼트</p>
       <p>산학연계 프로젝트로, 역사 상수도 사용량을 예측해 이상징후를 탐지하고 추정 원인을 관리자에게 전달.</p>
       <p><strong>담당</strong> · 데이터 분석, AI 모델 구축, 원인 분석 Agent 및 알림 기능 개발</p>
-      <p><sub>Python · LightGBM · LLM API · RAG</sub></p>
     </td>
   </tr>
   <tr>
@@ -25,14 +23,12 @@
       <p><strong>대상(총장상)</strong> · 2025 제1회 동국대학교 첨단융합대학 해커톤</p>
       <p>지원자의 서류·답변·표정·음성을 바탕으로 면접을 평가하고 개인별 커리어 로드맵을 추천.</p>
       <p><strong>담당</strong> · 팀장, 멀티에이전트 평가 구조 및 멀티모달 분석 기능 개발, 백엔드 구현</p>
-      <p><sub>LangGraph · Python · Node.js · MySQL</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ssungcoding/2024_ICONICTHON_TEAM_8_WEB">날찾아조: YOLOv8 기반 분실물 자동 탐지 서비스</a></h3>
       <p><strong>최우수상(SW교육원장상)</strong> · 2024 동국대학교 해커톤</p>
       <p>영상에서 남겨진 물건을 탐지하고 분실물 사진을 게시판에 자동 등록.</p>
       <p><strong>담당</strong> · 팀장, 객체 탐지 모델 학습, 분실 판단 로직, 백엔드 개발</p>
-      <p><sub>YOLOv8 · Roboflow · Node.js · MySQL</sub></p>
     </td>
   </tr>
 </table>
