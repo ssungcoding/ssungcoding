@@ -1,4 +1,4 @@
-<img src="./assets/profile-header.svg" alt="Sunghyun Kim — Software Engineer · AI Applications · Backend" width="100%">
+<img src="https://raw.githubusercontent.com/ssungcoding/ssungcoding/56a83836ccc84a04bc51d37e19bdc2d0b22556de/assets/profile-header.svg" alt="Sunghyun Kim — Software Engineer · AI Applications · Backend" width="100%">
 
 ## Award-Winning Projects
 
