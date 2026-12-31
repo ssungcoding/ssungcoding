@@ -63,7 +63,7 @@
 
 **[Differential substructure-pathway attention for drug response prediction](https://doi.org/10.1093/bioinformatics/btag272)**
 
-제2저자 · **Bioinformatics** · ISMB 2026  
+제2저자 · **Bioinformatics** · **ISMB 2026**  
 SCIE · JCR Q1 · IF 5.5 (2025)
 
 - **연구** · Differential Cross-Attention으로 약물의 부분 구조와 세포 내 경로 간의 관계를 학습해 약물 반응을 예측하는 모델
