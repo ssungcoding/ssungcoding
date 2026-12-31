@@ -6,13 +6,13 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ssungcoding/2026-farmthon">Ontoli: 장애인 개인예산 이용계획 시뮬레이터</a></h3>
-      <p>🏆 대상(총장상) · 2026 동국대-한국사회보장정보원 해커톤</p>
+      <p>🏆 <strong>대상(총장상)</strong> · 2026 동국대-한국사회보장정보원 해커톤</p>
       <p>활동 목표와 예산에 맞는 복지서비스 조합 비교 및 개인예산 이용계획 작성</p>
       <p><strong>담당</strong> · 팀장 / 온톨로지 설계, 멀티에이전트 추천 시스템 개발, 예산 검증 로직 구현</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/CSID-DGU/2026-1-CECD1-3-Hanwool-06">서울교통공사 상수도 이상 징후 탐지 서비스</a></h3>
-      <p>🏆 우수상 · 2026년 겨울 종합설계2 결과발표 전시회<br>🏆 장려상 · 2026학년도 1학기 S.M.A.R.T. 토너먼트</p>
+      <p>🏆 <strong>우수상</strong> · 2026년 겨울 종합설계2 결과발표 전시회<br>🏆 <strong>장려상</strong> · 2026학년도 1학기 S.M.A.R.T. 토너먼트</p>
       <p>서울교통공사 산학협력 · 역별 상수도 사용량 예측값과 실측값 비교, 이상 징후 탐지 및 추정 원인 알림</p>
       <p><strong>담당</strong> · 사용량 예측 모델 개발, 이상 판정 기준 설계, 원인 분석 에이전트 및 알림 기능 구현</p>
     </td>
@@ -20,13 +20,13 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ssungcoding/AIco">AIco: AI 면접·커리어 추천 플랫폼</a></h3>
-      <p>🏆 대상(총장상) · 2025 제1회 동국대학교 첨단융합대학 해커톤</p>
+      <p>🏆 <strong>대상(총장상)</strong> · 2025 제1회 동국대학교 첨단융합대학 해커톤</p>
       <p>지원 서류 기반 면접 질문 생성, 답변·표정·음성 분석을 통한 면접 피드백 및 진로 계획 제안</p>
       <p><strong>담당</strong> · 팀장 / 면접관 에이전트 간 토론 방식 설계, 표정·음성 분석 연동, 백엔드 및 진로 추천 기능 개발</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ssungcoding/2024_ICONICTHON_TEAM_8_WEB">날찾아조: YOLOv8 기반 분실물 자동 탐지 서비스</a></h3>
-      <p>🏆 최우수상(SW교육원장상) · 2024 동국대학교 해커톤</p>
+      <p>🏆 <strong>최우수상(SW교육원장상)</strong> · 2024 동국대학교 해커톤</p>
       <p>프린터실 이용자가 떠난 뒤 남은 카드·지갑 탐지 및 분실물 사진 자동 게시</p>
       <p><strong>담당</strong> · 팀장 / 객체 탐지 모델 학습, 분실 여부 판정 로직 구현, 게시판 자동 등록 기능 개발</p>
     </td>
@@ -59,7 +59,7 @@
 
 공동 제1저자 · arXiv preprint · 2026
 
-- 🏆 **우수상 · 한국컴퓨터종합학술대회(KCC 2026) 학부생 부문** · [국내 학술대회 논문](https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=939a26797889b620c85d2949c297615a)
+- 🏆 **우수상** · 한국컴퓨터종합학술대회(KCC 2026) 학부생 부문 · [국내 학술대회 논문](https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=939a26797889b620c85d2949c297615a)
 - **연구** · 논문에서 모델 개선 아이디어를 찾고 코드 수정과 성능 평가를 반복하는 멀티에이전트 프레임워크
 - **담당** · 멀티에이전트 아키텍처 설계 및 구현, 메인 실험, 논문 작성, 포스터 제작 및 발표
 
