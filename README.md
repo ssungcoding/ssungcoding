@@ -1,6 +1,9 @@
 <img src="./assets/profile-header.svg?v=agents-data" alt="Sunghyun Kim — Software Engineer · AI Agents · Data Engineering" width="100%">
 
-<h3>Major · Artificial Intelligence<br>Double Major · Data Science</h3>
+## Education
+
+- **Major** · Artificial Intelligence
+- **Double Major** · Data Science
 
 ## Award-Winning Projects
 
