@@ -59,9 +59,9 @@
 
 공동 제1저자 · arXiv preprint · 2026
 
+- 🏆 **우수상 · 한국컴퓨터종합학술대회(KCC 2026) 학부생 부문** · [국내 학술대회 논문](https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=939a26797889b620c85d2949c297615a)
 - **연구** · 논문에서 모델 개선 아이디어를 찾고 코드 수정과 성능 평가를 반복하는 멀티에이전트 프레임워크
 - **담당** · 시스템 설계, 제안한 구조가 코드에 반영됐는지 확인하는 검증 에이전트 구현, 실험 및 논문 작성
-- 🏆 우수상 · 한국컴퓨터종합학술대회(KCC 2026) 학부생 부문 · [국내 학술대회 논문](https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=939a26797889b620c85d2949c297615a)
 
 ### DiSPA
 
