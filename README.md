@@ -48,7 +48,7 @@
 
 ## Publications
 
-### MARBLE
+### [MARBLE](https://github.com/ssungcoding/MARBLE)
 
 **[Multi-Agent Reasoning for Bioinformatics Learning and Evolution](https://arxiv.org/abs/2601.14349)**
 
@@ -59,7 +59,7 @@
 - **담당** · 멀티에이전트 아키텍처 설계 및 구현, 메인 실험, 논문 작성, 포스터 제작 및 발표
 - **성과** · 6개 모델 비교 실험에서 최상위 비교군 코딩 에이전트 대비 평균 성능 개선 폭 **약 13% 향상**
 
-### DiSPA
+### [DiSPA](https://github.com/ssungcoding/DiSPA)
 
 **[Differential substructure-pathway attention for drug response prediction](https://doi.org/10.1093/bioinformatics/btag272)**
 
@@ -70,7 +70,7 @@ SCIE · JCR Q1 · IF 5.5 (2025)
 - **담당** · GNN 모듈 제거 및 FFN 기반 임베딩 구현, 학습 시간과 예측 오차 비교
 - **성과** · 개발 과정에서 에포크당 학습 시간 **97.5% 단축** (10분 → 15초), RMSE **25.8% 감소** (1.20 → 0.89)
 
-### PathCLAST
+### [PathCLAST](https://github.com/ssungcoding/PathCLAST)
 
 **[Pathway-augmented contrastive learning with attention for interpretable spatial transcriptomics](https://doi.org/10.1093/bib/bbag029)**
 
