@@ -37,7 +37,7 @@
 
 | Project | Description | Role |
 | :--- | :--- | :--- |
-| [**FinOntoli: 금융 서비스 기획 에이전트**](https://github.com/ssungcoding/FinOntoli) | Ontoli의 온톨로지 기반 복지서비스 추천 에이전트를 금융 서비스 기획에 확장 적용<br>공개 금융 데이터 분석을 통한 신규 서비스 기획안 및 기존 서비스 개선안 작성 | 개인 프로젝트 · 서비스 설계, 금융 데이터 모델링, 온톨로지 구축, 기획 에이전트 개발 |
+| [**FinOntoli: 금융 서비스 기획 에이전트**](https://github.com/ssungcoding/FinOntoli) | [Ontoli](https://github.com/ssungcoding/2026-farmthon)의 온톨로지 기반 복지서비스 추천 에이전트를 금융 서비스 기획에 확장 적용<br>공개 금융 데이터 분석을 통한 신규 서비스 기획안 및 기존 서비스 개선안 작성 | 개인 프로젝트 · 서비스 설계, 금융 데이터 모델링, 온톨로지 구축, 기획 에이전트 개발 |
 | [**Idea_Ton: 신조어 음성 번역 서비스**](https://github.com/ssungcoding/Idea_Ton) | 대화 속 신조어 인식 및 중·노년층을 위한 쉬운 풀이 제공 | 팀장 · 음성 인식 API 연동, 신조어 DB 구축, 백엔드 개발 |
 | [**SSEOP: 퍼스널 컬러·의류 색상 분석 서비스**](https://github.com/ssungcoding/SSEOP) | 피부색 기반 퍼스널 컬러 분류 및 의류의 주요 색상별 비율 시각화 | 이미지 분석 파이프라인 구축, FastAPI로 분석 결과 제공 |
 
