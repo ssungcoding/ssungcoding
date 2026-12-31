@@ -41,11 +41,6 @@
 | [**Idea_Ton: 신조어 음성 번역 서비스**](https://github.com/ssungcoding/Idea_Ton) | 대화 속 신조어 인식 및 중·노년층을 위한 쉬운 풀이 제공 | 팀장 · 음성 인식 API 연동, 신조어 DB 구축, 백엔드 개발 |
 | [**SSEOP: 퍼스널 컬러·의류 색상 분석 서비스**](https://github.com/ssungcoding/SSEOP) | 피부색 기반 퍼스널 컬러 분류 및 의류의 주요 색상별 비율 시각화 | 이미지 분석 파이프라인 구축, FastAPI로 분석 결과 제공 |
 
-### Competitions
-
-- **2026 AI·SW중심대학 디지털 경진대회** · AI 부문, 팀장  
-  코딩 에이전트의 다음 행동 예측 모델 개발 · 세션 로그 분석 및 전처리 설계
-
 ### Training
 
 - **LG Aimers 9기 수료** · LG AI연구원 · Phase 1 & 2  
