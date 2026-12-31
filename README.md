@@ -6,13 +6,13 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ssungcoding/2026-farmthon">Ontoli: 장애인 개인예산 이용계획 시뮬레이터</a></h3>
-      <p><strong>대상(총장상)</strong> · 2026 동국대-한국사회보장정보원 해커톤</p>
+      <p>🏆 대상(총장상) · 2026 동국대-한국사회보장정보원 해커톤</p>
       <p>이용자가 활동 목표와 예산에 맞는 복지서비스 조합을 비교하고 이용계획을 작성할 수 있습니다.</p>
       <p><strong>담당</strong> · 팀장 / 온톨로지 설계, 멀티에이전트 추천 시스템 개발, 예산 검증 로직 구현</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/CSID-DGU/2026-1-CECD1-3-Hanwool-06">서울교통공사 상수도 이상 징후 탐지 서비스</a></h3>
-      <p><strong>우수상</strong> · 2026년 겨울 종합설계2 결과발표 전시회<br><strong>장려상</strong> · 2026학년도 1학기 S.M.A.R.T. 토너먼트</p>
+      <p>🏆 우수상 · 2026년 겨울 종합설계2 결과발표 전시회<br>🏆 장려상 · 2026학년도 1학기 S.M.A.R.T. 토너먼트</p>
       <p>서울교통공사 산학협력 프로젝트입니다. 역별 상수도 사용량의 예측값과 실측값을 비교해 이상 징후와 추정 원인을 관리자에게 알립니다.</p>
       <p><strong>담당</strong> · 사용량 예측 모델 개발, 이상 판정 기준 설계, 원인 분석 에이전트 및 알림 기능 구현</p>
     </td>
@@ -20,13 +20,13 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ssungcoding/AIco">AIco: AI 면접·커리어 추천 플랫폼</a></h3>
-      <p><strong>대상(총장상)</strong> · 2025 제1회 동국대학교 첨단융합대학 해커톤</p>
+      <p>🏆 대상(총장상) · 2025 제1회 동국대학교 첨단융합대학 해커톤</p>
       <p>지원 서류를 바탕으로 면접 질문을 만들고, 답변과 표정·음성을 분석해 면접 피드백과 진로 계획을 제안합니다.</p>
       <p><strong>담당</strong> · 팀장 / 면접관 에이전트 간 토론 방식 설계, 표정·음성 분석 연동, 백엔드 및 진로 추천 기능 개발</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ssungcoding/2024_ICONICTHON_TEAM_8_WEB">날찾아조: YOLOv8 기반 분실물 자동 탐지 서비스</a></h3>
-      <p><strong>최우수상(SW교육원장상)</strong> · 2024 동국대학교 해커톤</p>
+      <p>🏆 최우수상(SW교육원장상) · 2024 동국대학교 해커톤</p>
       <p>프린터실 영상에서 사람이 떠난 뒤 남은 카드나 지갑을 감지해 사진을 분실물 게시판에 자동으로 올립니다.</p>
       <p><strong>담당</strong> · 팀장 / 객체 탐지 모델 학습, 분실 여부 판정 로직 구현, 게시판 자동 등록 기능 개발</p>
     </td>
@@ -61,7 +61,7 @@
 
 - **연구** · 논문에서 모델 개선 아이디어를 찾고 코드 수정과 성능 평가를 반복하는 멀티에이전트 프레임워크
 - **담당** · 시스템 설계, 제안한 구조가 코드에 반영됐는지 확인하는 검증 에이전트 구현, 실험 및 논문 작성
-- **한국컴퓨터종합학술대회(KCC 2026) 학부생 부문 우수상** · [국내 학술대회 논문](https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=939a26797889b620c85d2949c297615a)
+- 🏆 우수상 · 한국컴퓨터종합학술대회(KCC 2026) 학부생 부문 · [국내 학술대회 논문](https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=939a26797889b620c85d2949c297615a)
 
 ### DiSPA
 
