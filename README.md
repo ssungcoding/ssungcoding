@@ -2,8 +2,8 @@
 
 ## Education
 
-- **Major** · Artificial Intelligence
-- **Double Major** · Data Science
+- **Major** : Artificial Intelligence
+- **Double Major** : Data Science
 
 ## Award-Winning Projects
 
