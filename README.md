@@ -45,10 +45,13 @@
 | [**Idea_Ton: 신조어 음성 번역 서비스**](https://github.com/ssungcoding/Idea_Ton) | 중·노년층의 이해를 돕기 위해 음성 속 신조어를 쉬운 표현으로 변환 | 팀장 · 음성인식 API 연동, 신조어 DB 구축, 백엔드 개발 |
 | [**SSEOP: 퍼스널컬러·의류 색상 분석 서비스**](https://github.com/ssungcoding/SSEOP) | 사용자 사진에서 피부톤과 의류 대표 색상을 추출·분석 | 이미지 분석 파이프라인 및 FastAPI 구현 |
 
-### AI & Data Competitions
+### Competitions
 
-- **LG Aimers 9기** · 투구 제구 성공 확률 예측 모델 개발 — 팀장, 데이터 분석 및 모델 개선
 - **2026 AI·SW중심대학 디지털 경진대회** · AI 코딩 에이전트의 다음 행동 예측 모델 개발 — 팀장, 세션 로그 분석 및 전처리 설계
+
+### Training
+
+- **LG Aimers 9기 (Phase 1 & 2) 수료** · LG AI연구원 — AI 이론 교육 및 투구 제구 성공 확률 예측 모델 개발(팀장, 데이터 분석 및 모델 개선)
 
 ## Publications
 
